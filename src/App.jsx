@@ -2058,6 +2058,7 @@ export default function App() {
                             <option value="Stock">🟢 Stock</option>
                             <option value="Pinjam (Demo)">🟡 Pinjam (Demo)</option>
                             <option value="Service">🔧 Service</option>
+                            <option value="Barang Retur">🔄 Barang Retur</option>
                           </select>
                         ) : (
                           <select
@@ -2073,6 +2074,7 @@ export default function App() {
                             <option value="Penjualan">🔴 Penjualan</option>
                             <option value="Pinjam (Demo)">🟡 Pinjam (Demo)</option>
                             <option value="Service">🔧 Service</option>
+                            <option value="Barang Ganti Retur">🔄 Barang Ganti Retur</option>
                           </select>
                         )}
                       </div>
